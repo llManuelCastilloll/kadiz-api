@@ -1,0 +1,14 @@
+{
+    "compilerOptions": {
+      "baseUrl": ".",
+      "outDir": "./dist",
+      "paths": {
+        "@/*": ["./src/*"]
+      }
+    },
+    "tsc-alias": {
+      "resolveFullPaths": true,
+      "verbose": true
+    }
+  }
+  

@@ -1,0 +1,46 @@
+{
+    "compilerOptions": {
+      "target": "ES2021",
+      "module": "ESNext",
+      "lib": ["ES2021"],
+      "declarationMap": true,
+      "noImplicitThis": true,
+      "alwaysStrict": true,
+      "moduleResolution": "node",
+      "outDir": "./dist",
+      "rootDir": ".",
+      "experimentalDecorators": true,
+      "emitDecoratorMetadata": true,
+      "incremental": true,
+      "allowJs": false,
+      "allowSyntheticDefaultImports": true,
+      "forceConsistentCasingInFileNames": true,
+      "skipDefaultLibCheck": true,
+      "noImplicitAny": true,
+      "noImplicitReturns": true,
+      "noFallthroughCasesInSwitch": true,
+      "exactOptionalPropertyTypes": true,
+      "declaration": true,
+      "removeComments": false,
+      "noErrorTruncation": true,
+      "preserveWatchOutput": true,
+      "noUnusedLocals": true,
+      "noUnusedParameters": true,
+      "useUnknownInCatchVariables": true,
+      "noPropertyAccessFromIndexSignature": true,
+      "allowUnusedLabels": false,
+      "allowUnreachableCode": false,
+      "jsx": "react",
+      "baseUrl": ".",
+      "paths": {
+        "@/*": ["./src/*"],
+        "db/*": ["./prisma/*"],
+        "scripts/*": ["./scripts/*"],
+        "tests/*": ["./__tests__/*"]
+      }
+    },
+    "include": ["src/**/*", "scripts/**/*", "__tests__/**/*"],
+    "exclude": ["node_modules", "dist"],
+    "extends": "@total-typescript/tsconfig/tsc/no-dom/app"
+  }
+  
